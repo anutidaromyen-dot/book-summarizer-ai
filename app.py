@@ -34,7 +34,7 @@ if uploaded_file is not None:
             # 2. ส่งข้อความให้ AI วิเคราะห์และสรุป
             prompt = f"ช่วย{summary_type} จากเนื้อหาหนังสือต่อไปนี้ให้เข้าใจง่ายและเป็นระเบียบ:\n\n{text[:30000]}"
             response = client.models.generate_content(
-                model="gemini-3.6-flash",
+                model="gemini-3.8-flash",
 
                 contents=prompt)
             
