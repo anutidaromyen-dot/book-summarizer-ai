@@ -32,9 +32,9 @@ if uploaded_file is not None:
                 text += page.extract_text() or ""
             
             # 2. ส่งข้อความให้ AI วิเคราะห์และสรุป
-            prompt = f”ช่วย{summary_type} จากเนื้อหาหนังสือต่อไปนี้ให้อ่านง่ายและเป็นระเบียบ:\n\n{text[:15000]}“
+            prompt = f"ช่วย{summary_type} จากเนื้อหาหนังสือต่อไปนี้ให้อ่านง่ายและเป็นระเบียบ:\n\n{text[:15000]}"
             response = client.models.generate_content(
-                model=”gemini-2.5-flash“,
+                model="gemini-2.5-flash",
 
                 contents=prompt)
             
